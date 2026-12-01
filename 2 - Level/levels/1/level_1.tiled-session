@@ -1,0 +1,100 @@
+{
+    "activeFile": "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/level_data/level0.tmx",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/level_data/level0.tmx": {
+            "scale": 0.2837630208333333,
+            "selectedLayer": 7,
+            "viewCenter": {
+                "x": 1955.8573853989815,
+                "y": 861.6344697838755
+            }
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/PALMS.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/coinTiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/coin_tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/crates.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/enemy_TILES.tsx": {
+            "scaleInDock": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/enemy_tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/grass_Tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/grass_tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/palms.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/player_TILES.tsx": {
+            "scaleInDock": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/player_tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/terrainTiles.tsx": {
+            "scaleInDock": 1
+        },
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/terrain_tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/5",
+    "map.height": 11,
+    "map.lastUsedExportFilter": "CSV files (*.csv)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 64,
+    "map.tileWidth": 64,
+    "map.width": 60,
+    "openFiles": [
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/level_data/level0.tmx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/coin_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/crates.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/enemy_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/grass_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/palms.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/player_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/terrain_tiles.tsx"
+    ],
+    "project": "level_1.tiled-project",
+    "recentFiles": [
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/terrain_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/player_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/palms.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/grass_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/enemy_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/crates.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/tilesets/coin_tiles.tsx",
+        "/home/mycas/Downloads/Python/NewProjects/DE/2 - Level/levels/level_data/level0.tmx"
+    ]
+}
